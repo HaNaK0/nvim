@@ -7,12 +7,12 @@ vim.o.tabstop = 4
 vim.o.expandtab = false
 vim.o.exrc = true
 
-local love_file = vim.fn.findfile("build_love.sh", ".", 1)
-if love_file ~= "" then
-	--vim.api.nvim_create_autocmd("BufWritePost", { pattern = "*.lua", command = ":!bash " .. love_file })
-	vim.api.nvim_create_user_command("B", ":!bash " .. love_file , {})
-	print("registered love build autocmd")
-end
+-- local love_file = vim.fn.findfile("build_love.sh", ".", 1)
+-- if love_file ~= "" then
+-- 	--vim.api.nvim_create_autocmd("BufWritePost", { pattern = "*.lua", command = ":!bash " .. love_file })
+-- 	vim.api.nvim_create_user_command("B", ":!bash " .. love_file , {})
+-- 	print("registered love build autocmd")
+-- end
 
 vim.keymap.set("n", "<leader>d", function()
 	vim.diagnostic.open_float()
